@@ -1,11 +1,1 @@
-hello
-sdlfjsdf
-
-
-
-
-
-
-sdlfsdlfsndf
-sdf;sdjf
-lsfas;dja
+[Handling Homeworks using Issues](https://github.com/Egain-Script/Test-homework-submiting/wiki/How-to-handle-homework-with-Issues)
